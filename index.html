@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f9ff">
+  <title>Lumen Dental Studio — Care that feels considered</title>
+  <meta name="description" content="An independent dental studio for preventive, restorative and cosmetic care. Clear plans, gentle treatment, appointments that run on time.">
+  <link rel="preload" href="assets/fonts/bricolage-0.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/manrope-0.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/img/hero.jpg" as="image" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header glass" id="top">
+    <div class="nav-wrap">
+      <a class="brand" href="#top" aria-label="Lumen Dental Studio, home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" focusable="false">
+            <path d="M12 4.2c-1.4 0-2.2-.8-3.6-.8-1.8 0-3 1-3.2 2.8-.3 2.6.7 5 1.4 7.6.6 2.3.9 4.9 2.3 4.9 1.3 0 1.5-1.9 2-3.3.4-1.2.6-1.8 1.1-1.8s.7.6 1.1 1.8c.5 1.4.7 3.3 2 3.3 1.4 0 1.7-2.6 2.3-4.9.7-2.6 1.7-5 1.4-7.6-.2-1.8-1.4-2.8-3.2-2.8-1.4 0-2.2.8-3.6.8Z" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-name">Lumen<span class="brand-sub">Dental Studio</span></span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary">
+        <a href="#treatments">Treatments</a>
+        <a href="#about">Our approach</a>
+        <a href="#reviews">Patients</a>
+        <a href="#visit">Visit</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="nav-phone" href="tel:+442079460102">020 7946 0102</a>
+        <a class="btn btn-primary btn-sm" href="#visit">Book a visit
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M9 6h9v9"/></svg>
+        </a>
+      </div>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 class="display split-words" id="hero-title">A calmer, brighter way to care for your smile.</h1>
+        <p class="hero-lead reveal">Preventive care, thoughtful cosmetic work and unhurried appointments — delivered with modern precision and a genuinely gentle touch.</p>
+        <div class="hero-actions reveal">
+          <a class="btn btn-primary" href="#visit">Book an appointment
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M9 6h9v9"/></svg>
+          </a>
+          <a class="link-arrow" href="#treatments">Explore treatments
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg>
+          </a>
+        </div>
+        <ul class="assurances reveal">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>Clear pricing before treatment</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>Appointments that run on time</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>Gentle care at every age</li>
+        </ul>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="hero-frame">
+          <img src="assets/img/hero.jpg" width="1400" height="936" alt="A bright, modern dental operatory with natural light" fetchpriority="high" decoding="async">
+        </div>
+        <div class="booking-card glass" data-tilt>
+          <div class="booking-head">
+            <span class="booking-status"><span class="status-dot" aria-hidden="true"></span>Next available</span>
+            <time class="booking-date" id="booking-date" datetime="2026-12-22">this week</time>
+          </div>
+          <p class="booking-title">Pick a time that suits you</p>
+          <div class="slots" role="group" aria-label="Available appointment times">
+            <button class="slot" type="button" aria-pressed="false">09:30</button>
+            <button class="slot" type="button" aria-pressed="false">11:15</button>
+            <button class="slot" type="button" aria-pressed="false">14:00</button>
+            <button class="slot" type="button" aria-pressed="false">16:30</button>
+          </div>
+          <button class="btn btn-primary booking-confirm" id="booking-confirm" type="button" aria-disabled="true">Select a time</button>
+          <p class="booking-note" id="booking-note" role="status" aria-live="polite">No payment needed to reserve.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="treatments section" id="treatments" aria-labelledby="treatments-title">
+      <div class="section-head">
+        <h2 class="display reveal" id="treatments-title">Care for every chapter of your smile.</h2>
+        <p class="section-intro reveal">From a twice-yearly clean to a complete smile makeover, every plan starts with a conversation and ends with a clear answer.</p>
+      </div>
+
+      <div class="treatments-layout">
+        <article class="feature glass" data-tilt>
+          <div class="feature-media">
+            <img src="assets/img/clinic.jpg" width="1200" height="800" alt="A calm, light-filled treatment room" loading="lazy" decoding="async">
+          </div>
+          <div class="feature-body">
+            <h3 class="display">Cosmetic dentistry</h3>
+            <p>Subtle, considered changes that still look entirely like you. We design the result with you before we begin.</p>
+            <a class="link-arrow" href="#visit">Ask about cosmetic care
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <div class="treatment-list">
+          <a class="treatment-row glass" href="#visit">
+            <div class="row-text"><h3>Preventive &amp; hygiene</h3><span>Gentle cleans, checks and a plan that keeps problems small.</span></div>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M9 6h9v9"/></svg>
+          </a>
+          <a class="treatment-row glass" href="#visit">
+            <div class="row-text"><h3>Implants &amp; restorative</h3><span>Thoughtful rebuilds that restore comfort, function and confidence.</span></div>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M9 6h9v9"/></svg>
+          </a>
+          <a class="treatment-row glass" href="#visit">
+            <div class="row-text"><h3>Alignment &amp; orthodontics</h3><span>Straightening options for adults and teenagers, explained plainly.</span></div>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M9 6h9v9"/></svg>
+          </a>
+          <a class="treatment-row glass" href="#visit">
+            <div class="row-text"><h3>Whitening &amp; finishing</h3><span>Safe, professional brightening with results you can maintain.</span></div>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M9 6h9v9"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="manifesto" id="about" aria-labelledby="manifesto-title">
+      <div class="manifesto-inner">
+        <h2 class="display split-words light" id="manifesto-title">Good dentistry should feel less like a procedure, more like being looked after.</h2>
+        <p class="manifesto-body reveal">We take time to listen, to explain and to get the small things right — from the light in the room to the way we set out your options.</p>
+      </div>
+    </section>
+
+    <section class="story section" aria-labelledby="story-title">
+      <div class="story-media reveal">
+        <img src="assets/img/detail.jpg" width="1200" height="1800" alt="A quiet, light-filled dental chair in the studio" loading="lazy" decoding="async">
+      </div>
+      <div class="story-copy">
+        <h2 class="display reveal" id="story-title">A practice built around people.</h2>
+        <p class="reveal">Lumen is an independent studio in the heart of the city. Our clinicians work together, share decisions and keep your plan refreshingly simple: what matters, why it matters, and what happens next.</p>
+        <ul class="cred-list reveal">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>One clinician who knows your history</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>Digital scans instead of impressions</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>A written plan and costs before we begin</li>
+        </ul>
+        <a class="link-arrow reveal" href="#visit">See how a visit works
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <section class="reviews section" id="reviews" aria-labelledby="reviews-title">
+      <h2 class="display reveal" id="reviews-title">What patients say.</h2>
+      <figure class="quote glass" data-tilt>
+        <svg class="quote-mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M20 12C12 15 8 21 8 29c0 5 3 8 7 8 4 0 7-3 7-7 0-4-3-7-7-7 1-4 4-7 9-9Zm20 0c-8 3-12 9-12 17 0 5 3 8 7 8 4 0 7-3 7-7 0-4-3-7-7-7 1-4 4-7 9-9Z"/></svg>
+        <blockquote class="display">I came in nervous and left genuinely relaxed. Everything was explained, nothing was rushed, and the result feels completely natural.</blockquote>
+        <figcaption>
+          <span class="avatar" aria-hidden="true">SK</span>
+          <span class="who"><strong>Sarah K.</strong><span>Patient · preventive &amp; cosmetic care</span></span>
+          <span class="stars" role="img" aria-label="Five out of five stars">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.5l6.1-.9Z"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.5l6.1-.9Z"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.5l6.1-.9Z"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.5l6.1-.9Z"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.5l6.1-.9Z"/></svg>
+          </span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="visit section" id="visit" aria-labelledby="visit-title">
+      <div class="visit-card glass" data-tilt>
+        <div class="visit-top">
+          <h2 class="display reveal" id="visit-title">Your first visit, made simple.</h2>
+          <p class="reveal">Tell us what you need and we'll find a time. There's no charge for an initial conversation.</p>
+          <a class="btn btn-primary reveal" href="tel:+442079460102">Call the practice
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M9 6h9v9"/></svg>
+          </a>
+        </div>
+        <dl class="visit-details reveal">
+          <div><dt>Find us</dt><dd>42-B, Block F, Gulberg II<br>Lahore, Punjab 54660, Pakistan</dd></div>
+          <div><dt>Opening hours</dt><dd>Mon–Fri · 8:30–18:00<br>Saturday by appointment</dd></div>
+          <div><dt>Speak to us</dt><dd><a href="tel:+442079460102">020 7946 0102</a><br><a href="mailto:hello@lumendental.example">hello@lumendental.example</a></dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <a class="brand" href="#top" aria-label="Lumen Dental Studio, back to top">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" focusable="false">
+            <path d="M12 4.2c-1.4 0-2.2-.8-3.6-.8-1.8 0-3 1-3.2 2.8-.3 2.6.7 5 1.4 7.6.6 2.3.9 4.9 2.3 4.9 1.3 0 1.5-1.9 2-3.3.4-1.2.6-1.8 1.1-1.8s.7.6 1.1 1.8c.5 1.4.7 3.3 2 3.3 1.4 0 1.7-2.6 2.3-4.9.7-2.6 1.7-5 1.4-7.6-.2-1.8-1.4-2.8-3.2-2.8-1.4 0-2.2.8-3.6.8Z" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-name">Lumen<span class="brand-sub">Dental Studio</span></span>
+      </a>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="#treatments">Treatments</a>
+        <a href="#about">Our approach</a>
+        <a href="#reviews">Patients</a>
+        <a href="#visit">Visit</a>
+      </nav>
+    </div>
+    <p class="fine-print">© 2026 Lumen Dental Studio. Demo website — clinic details, availability and testimonials are illustrative.</p>
+  </footer>
+</body>
+</html>
