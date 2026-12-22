@@ -1,6 +1,6 @@
 ---
-name: Lumen Dental Studio
-description: A white-and-blue dental studio site built from luminous glass panels over cool light.
+name: Lumen Clinic
+description: A white-and-blue multi-specialty clinic site built from luminous glass panels over cool light.
 colors:
   ground: "#f6faff"
   ink: "#0a2540"
@@ -134,7 +134,7 @@ components:
 
 ## Overview
 
-A bright, independent dental studio rendered as cool daylight: white surfaces, blue light, and translucent glass panels that feel precise rather than decorative. The page is a Persuade surface — the visitor should understand the care on offer and book a visit within seconds.
+A bright, independent multi-specialty clinic rendered as cool daylight: white surfaces, blue light, and translucent glass panels that feel precise rather than decorative. The page is a Persuade surface — the visitor should understand the seven practices, meet the consultants, and book a visit within seconds.
 
 ## Colors
 
@@ -158,11 +158,11 @@ Rounded corners form a concentric family: nested elements use progressively smal
 
 ## Components
 
-Primary buttons use the blue gradient with a 44px-plus hit area and an instant press scale. Appointments use four selectable time slots inside the hero glass card; selection enables the reserve action and announces its demo-only status.
+Primary buttons use the blue gradient with a 44px-plus hit area and an instant press scale. The hero glass card offers a doctor quick-picker with an auto-selected practice readout and four available times that carry the selection into the full booking form. The booking form auto-selects a practice from the chosen doctor, generates that doctor's available days and time slots, and stores demo appointments locally with a reference code and calendar download.
 
 ## Image provenance
 
-`assets/img/hero.jpg`, `clinic.jpg` and `detail.jpg` are Unsplash photographs downloaded at build time (`images.unsplash.com` photo IDs `1777331903190-341a3dd0441b`, `1704455306251-b4634215d98f` and `1728342057953-94bfad8f0e7e`) under the Unsplash License. They are illustrative demo assets, not photographs of an actual clinic.
+All imagery is illustrative demo stock selected to show no women. Unsplash photographs (Unsplash License): `hero.jpg`, `clinic.jpg` and `detail.jpg` (`images.unsplash.com` photo IDs `1777331903190-341a3dd0441b`, `1704455306251-b4634215d98f`, `1728342057953-94bfad8f0e7e`); `practice-general.jpg` (`1584982751601-97dcc096659c`), `practice-cardiology.jpg` (`1615486511484-92e172cc4fe0`), `practice-dermatology.jpg` (`1556228720-195a672e8a03`), `practice-paediatrics.jpg` (`1544126592-807ade215a0b`), `practice-orthopaedics.jpg` (`1551601651-2a8555f1a136`), `doctor-hamza.jpg` (`1612349317150-e413f6a5b16d`), `doctor-usman.jpg` (`1622902046580-2b47f47f5471`) and `doctor-danish.jpg` (`1580281658626-ee379f3cce93`). Pexels photographs (Pexels License): `practice-ophthalmology.jpg` (`photos/6129045`), `doctor-ahmed.jpg` (`photos/4989168`), `doctor-imran.jpg` (`photos/8460157`) and `doctor-saad.jpg` (`photos/4173239`). StockSnap photographs (CC0): `hero-team.jpg` (`GSBJXWRSDV`), `doctor-bilal.jpg` (`KN1OCKC4Y2`) and `doctor-faisal.jpg` (`XTPQ1UMFH1`). They are illustrative demo assets, not photographs of an actual clinic or its practitioners.
 
 ## Do's and Don'ts
 
@@ -170,14 +170,14 @@ Do keep glass over the blue ground, never stacked on another light glass surface
 
 ## Direction contract
 
-THESIS: A dental site that reads like a design studio's work — quiet daylight, editorial type, and a real booking control in the first viewport rather than a brochure hero.
+THESIS: A multi-specialty clinic site that reads like a design studio's work — quiet daylight, editorial type, and a real booking control in the first viewport rather than a brochure hero.
 
 OWN-WORLD: White ground with cool blue washes, confident Bricolage Grotesque display, Manrope controls, and luminous glass panels with offset shadows and a light-catching sheen.
 
-STORY: This is careful, modern, independent care. Visitors see the treatments, understand the calm approach, choose a time, and know exactly what to do next.
+STORY: This is careful, modern, independent care across seven practices. Visitors see the practices, meet the named consultants, choose a doctor and a working time, and know exactly what to do next.
 
-FIRST VIEWPORT: Sticky glass nav; left column a four-line Bricolage Grotesque headline with word-by-word reveal, short lead, blue primary button and three assurances; right column a framed clinic photograph with a floating glass card offering four selectable slots and a reserve action.
+FIRST VIEWPORT: Sticky glass nav; left column a four-line Bricolage Grotesque headline with word-by-word reveal, short lead, blue primary button and three assurances; right column a framed clinicians photograph with a floating glass card offering a doctor picker, auto-selected practice and four selectable times.
 
-FORM: Persuade landing page, code-led. Built as static HTML/CSS/JS with self-hosted fonts and local imagery. Seed reference: none (unavailable).
+FORM: Persuade landing page with an interactive appointment flow, code-led. Built as static HTML/CSS/JS with self-hosted fonts and local imagery. Seed reference: none (unavailable).
 
 FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance.
